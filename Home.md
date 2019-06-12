@@ -9,11 +9,11 @@
 #### Normal  functioning:
 ![alt](https://github.com/HilalMehdi/100DaysOfMlCOde/blob/master/normal.jpg)
 
-##### Value error:
+##### Value Error:
 ![alt](https://github.com/HilalMehdi/100DaysOfMlCOde/blob/master/Valueerr.jpg)
 
 ###### Value type Error:
 ![alt](https://github.com/HilalMehdi/100DaysOfMlCOde/blob/master/IntError.jpg)
 
-####### ZeroDivisionError:
+###### ZeroDivisionError:
 ![alt](https://github.com/HilalMehdi/100DaysOfMlCOde/blob/master/ZeroDivisionError.jpg)
